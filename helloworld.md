@@ -1,5 +1,7 @@
-### ハローワールド的な
+[[next >>|basic]]
 
+ハローワールド的な
+==============
 ```tex
 \documentclass{jsarticle}
 \begin{document}
@@ -60,3 +62,5 @@ dvipdfmx practice.dvi
 ```sh
 ptex2pdf -l practice.tex
 ```
+
+[[next >>|basic]]
