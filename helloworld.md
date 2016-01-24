@@ -55,7 +55,7 @@ dvipdfmx practice.dvi
 話は戻して、このコマンドを実行すると肝心なpdfが作成されているものと思います。
 こんな感じのpdfが出力されていたらオーケーです。
 
-![insert](images/insert.png)
+![intro](images/intro.png)
 
 ちなみに、これら二つのコマンドを連続して実行するものとして、ptex2pdfというものがあります。
 オプションなど詳しくは[こちら](http://oku.edu.mie-u.ac.jp/~okumura/texwiki/?ptex2pdf)を参考に。
