@@ -11,3 +11,23 @@ Windows, OSX, Linux, BSDなどほとんどのOS上で動きます。
     「MacTeX重いわ」「無駄多いで」という人にはbasicTeX。
     私はこっち使ってます（私が誰か気になったらblameしてね）。
     basicTeXにtlmgrで必要になったパッケージを追加していくスタイル。
+
+- Windows
+  - [TeXインストーラ](http://www.math.sci.hokudai.ac.jp/~abenori/soft/abtexinst.html)
+    上記をインスコしてやるのが楽そう
+    - [参考のBlog記事](http://did2memo.net/2012/04/23/easy-latex-install-windows-201204/)
+
+- Linux 
+```
+sudo apt-get update
+sudo apt-get install texlive texlive-lang-cjk 
+```
+ですかね。もしかしたらpopplerが必要かもしれません。
+
+- インストールする際の注意点
+  - 分からなかったらgoogle先生に聞く
+  - きつかったら聞ける人に助けを乞う
+  - 泣かない
+  - めげない
+
+分からない部分はしっかりググりましょう。ググり方を覚えるのが上達のコツです。
