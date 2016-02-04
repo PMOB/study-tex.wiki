@@ -22,24 +22,29 @@ LaTeXを使う意味について
 platex practice.tex
 ```
 
-このコマンドを打つとなんかヴェアアって出力されて
-`practice.log`、`practice.aux`、`practice.dvi`というファイルが生成されます。
+このコマンドを打つとなんかヴェアアっとログが出力されて、
+`practice.log`, `practice.aux`, `practice.dvi`
+というファイルが生成されます。
 これはそれぞれ
-`.log`はplatexのビルドログ、
-`.aux`は次のビルドの為の補助（auxiliary）ファイル、
-`.dvi`は文書だと思っていただいて大丈夫です。
-dviは "Device Independent File" の意味で、
+
+- `.log`
+  platexのビルドログ、
+- `.aux`
+  次のビルドの為の補助（auxiliary）ファイル、
+- `.dvi`
+  文書本体
+
+だと思っていただいて大丈夫です。
+`.dvi`は "Device Independent File" の意味で、
 出力デバイスに依存しない形式の版の状態です。
-auxはlabelやciteなどの参照に使われるのですが、
+`.aux`は`label`や`cite`などの参照に使われるのですが、
 これらは後でのお楽しみ。
 ビルドログにはエラーメッセージなど重要な情報が載っていますので、
-この先困ったらコイツを確認するようにしましょう。
+この先困ったら`.log`を確認するようにしましょう。
 
-細かいことは後回しにして（気になったら[Webリンク](https://github.com/PMOB/study-tex/blob/master/links.md)なんかもチェキしていただいて）、
+細かいことは後回しにして（気になったら[Webリンク](https://github.com/PMOB/study-tex/blob/master/links.md)なんかも随時チェキしていただいて）、
 このdviを出力形式に変換するわけですが、
-これは基本的にPDFに出力するものだと思っていただいて結構です。
-「あーTeXをこのDTPの形式に出力できないかなー」となったときにdviからの変換ができないか調べる、
-という考え方でいいと思います。
+これはdviからPDFに変換する作業だと思っていただいて結構です。
 
 dviファイルをpdfに出力するにはdvipdfmxというソフトウェアを使います。
 
@@ -50,12 +55,13 @@ dvipdfmx practice.dvi
 ちなみに、platex、dvipdfmxともに拡張子は省略できます。
 気持ち悪いですがシェルスクリプトなどで自動化する際は拡張子をいちいち弄らなくて済むので楽です（でもやっぱり明示しないと気持ち悪いです）。
 
-話は戻して、このコマンドを実行すると肝心なpdfが作成されているものと思います。
+話を戻して、このコマンドを実行すると肝心な`practice.pdf`が作成されているものと思います。
 こんな感じのpdfが出力されていたらオーケーです。
 
 ![intro](images/intro.png)
 
-ちなみに、これら二つのコマンドを連続して実行するものとして、ptex2pdfというものがあります。
+texからpdfへの変換は頻繁に行われるため、
+簡単のためにこれら二つのコマンドを連続して実行するものとして、`ptex2pdf`というものがあります。
 オプションなど詳しくは[こちら](http://oku.edu.mie-u.ac.jp/~okumura/texwiki/?ptex2pdf)を参考に。
 
 ```sh
