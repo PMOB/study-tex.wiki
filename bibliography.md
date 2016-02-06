@@ -29,7 +29,7 @@ PMOBではstudy-texリポジトリ\cite{PMOBTeX}でTeXの知識をまとめて�
 `thebibliography`環境は、定義する参考文献の数を引数としてとります。
 この数字以上に定義された参考文献は無視されます。
 つまり参考文献を全て表示するならとりあえずデカい数字を書いておけばいいので
-99とか書く習慣があります（悪習感ある）。
+99とか書く（あまりよくない）習慣があります。
 
 次に、BibTeXデータベースを使用した方法を紹介します。
 
@@ -48,11 +48,11 @@ PMOBではstudy-texリポジトリ\cite{PMOBTeX}でTeXの知識をまとめて�
 `biblio.bib`
 ```tex
 @misc{PMOBTeX,
-    author = "PMOB",
-    title = "{PMOB} / study-tex",
-    month = "Jan",
-    year = "2016",
-    howpublished = "\url{https://github.com/PMOB/study-tex}"
+    author = {{PMOB}},
+    title = {{PMOB} / study-tex},
+    month = {Jan},
+    year = {2016},
+    howpublished = {\url{https://github.com/PMOB/study-tex}}
 }
 ```
 
@@ -68,12 +68,12 @@ PMOBではstudy-texリポジトリ\cite{PMOBTeX}でTeXの知識をまとめて�
 | booklet | 小冊子 |
 | misc | 特に指定はありません |
 
-種別によって内容の要素の種類は異なります。
+種別によって持てる要素の種類は異なります。
 例えばbookにはpublisherとtitleとyearが必須要素としてあり、
 articleはtitleとyearのほか、authorとjournalが必須要素としてあります。
 
 文頭の文字以外は自動的に小文字に変更されますが、
-`{}`で囲まれた範囲は大文字となります。
+`{}`で囲まれた範囲は大文字小文字が記述した通りとなります。
 
 BibTeXを使う際は`.bib`ファイルをコンパイルする必要がありますが、
 これは`.aux`への操作となります。
@@ -92,10 +92,10 @@ bibtex practice.aux
 ![bibtex](images/bibtex.png)
 
 この二つの大きな違いは、
-BibTeXを使った場合は参考文献の項目が自動的に生成されるのに対して、
+BibTeXを使った場合は参考文献の項目が統一されて自動的に生成されるのに対して、
 `thebibliography`環境を使った場合はそれぞれの参考文献の記述に融通が効く
 という点です。
-基本的にBibTeXがいいように思います。
+参考文献の書式は統一されていた方が見やすいですから、基本的にBibTeXがいいように思います。
 BibTeXを`\input`されたファイル内にも適用するには、
 `.tex`をコンパイルして、
 作成された`.aux`について`.bib`をコンパイルして`.bbl`を作成し、
