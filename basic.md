@@ -31,9 +31,7 @@
 "LaTeX"の文字列にバックスラッシュ（環境によっては円マークでも大丈夫です）を入れました。
 注意として、今回はうしろに空白を入れるようにしてください。
 
-- - -
 ![symbol](images/symbol.png)
-- - -
 
 文書中のバックスラッシュを追加した部分がLaTeXのロゴになっています。
 TeXには **シンボル** というものが用意されています。
@@ -62,9 +60,7 @@ copyrightのマルC記号や、トレードマークなどの記号がこれに�
 \end{document}
 ```
 
-- - -
 ![section](images/section.png)
-- - -
 
 ついでにLaTeXをロゴにしました。
 
@@ -89,9 +85,7 @@ copyrightのマルC記号や、トレードマークなどの記号がこれに�
 \end{document}
 ```
 
-- - -
 ![sections](images/sections.png)
-- - -
 
 ここでdocumentclassについて説明する必要が出てきました。
 documentclassは、その文書がどんな文書か示すために用いられます。
@@ -132,9 +126,7 @@ chapterなどの特殊な表題が加えられていたりします。
 \end{document}
 ```
 
-- - -
 ![enumerate](images/enumerate.png)
-- - -
 
 数字付き箇条書きにはenumerateという **環境** を使いますが、
 今回は標準のenumerateを拡張する **パッケージ** であるenumitemを使ってみました。
@@ -209,9 +201,7 @@ TeXの大切な利点を忘れていました。
 \end{document}
 ```
 
-- - -
 ![insert](images/insert.png)
-- - -
 
 このように、
 enumerate環境を用いると箇条書きに添える番号は自動的に付与してくれます。
