@@ -8,7 +8,7 @@ TeXの基本や書き方についてまとめます。
   - [[書く|intro]]
     0. [[ハローワールド的な|helloworld]]
     0. [[基本的な記述|basic]]
-    0. [[ラベルと参照|referencing]]
+    0. [[ラベルと参照|reference]]
     0. [[数式の記述|equation]]
     0. [[参考文献|bibliography]]
     0. プリアンブルとスタイルファイル
