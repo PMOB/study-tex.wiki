@@ -62,8 +62,6 @@ copyrightのマルC記号や、トレードマークなどの記号がこれに�
 
 ![section](images/section.png)
 
-ついでにLaTeXをロゴにしました。
-
 このようにsectionというものを使うと、
 レポートや技術書によくある章・節・項を扱うことができます。
 基本的に、章はsection、節はsubsection、項はsubsubsectionとなります。
