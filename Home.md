@@ -14,7 +14,7 @@ TeXの基本や書き方についてまとめます。嘘です。だいたいLa
     0. [[プリアンブルとスタイルファイル|style]]
     0. [[他マークアップ言語からの変換|convert]]
   - [[エディタ|editor]]
-- [[チートシート|cheat-sheet]]
+- [[mini-リファレンス|mini-reference]]
 - Tips
 
 「これ違うけど」「なんだこのクソ分かりづらい」ということがあったら[@PMOB_](https://twitter.com/PMOB_)へ一報願いたく
