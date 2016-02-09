@@ -5,6 +5,16 @@ mini-リファレンス
 
 図
 -------
+
+```tex
+\begin{figure}[H]
+  \centering
+  \includegraphics[options]{path/to/image}
+  \caption{what this is}
+  \label{fig:something}
+\end{figure}
+```
+
 図の利用には`figure`環境を使います。
 また、画像の挿入には`includegraphics`コマンドを使いますが、
 これを利用するには`graphicx`パッケージを利用することになります。
