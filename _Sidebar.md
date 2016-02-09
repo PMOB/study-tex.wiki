@@ -4,5 +4,5 @@
   - [[インストール|install]]
   - [[書く|intro]]
   - [[エディタ|editor]]
-- mini-リファレンス
+- [[チートシート|cheat-sheet]]
 - Tips
