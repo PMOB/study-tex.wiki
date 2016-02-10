@@ -5,4 +5,8 @@
   - [[書く|intro]]
   - [[エディタ|editor]]
 - [[mini-リファレンス|mini-reference]]
+  - [[図|reference-figure]]
+  - 表
+  - リスト
+  - 数学表現
 - Tips
