@@ -15,6 +15,10 @@ TeXの基本や書き方についてまとめます。嘘です。だいたいLa
     0. [[他マークアップ言語からの変換|convert]]
   - [[エディタ|editor]]
 - [[mini-リファレンス|mini-reference]]
+  - [[図|reference-figure]]
+  - 表
+  - リスト
+  - 数学表現
 - Tips
 
 「これ違うけど」「なんだこのクソ分かりづらい」ということがあったら[@PMOB_](https://twitter.com/PMOB_)へ一報願いたく
