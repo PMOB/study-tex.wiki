@@ -5,6 +5,6 @@ mini-リファレンス
 長くなったので分割
 
 - [[図|reference-figure]]
-- 表
-- リスト
-- 数学表現
+- [[表|reference-table]]
+- [[リスト|reference-list]]
+- [[数学表現|reference-expression]]
