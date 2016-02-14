@@ -16,9 +16,9 @@ TeXの基本や書き方についてまとめます。嘘です。だいたいLa
   - [[エディタ|editor]]
 - [[mini-リファレンス|mini-reference]]
   - [[図|reference-figure]]
-  - 表
-  - リスト
-  - 数学表現
-- Tips
+  - [[表|reference-table]]
+  - [[リスト|reference-list]]
+  - [[数学表現|reference-expression]]
+- [[Tips|Tips]]
 
 「これ違うけど」「なんだこのクソ分かりづらい」ということがあったら[@PMOB_](https://twitter.com/PMOB_)へ一報願いたく
