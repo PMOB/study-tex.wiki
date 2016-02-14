@@ -6,7 +6,7 @@
   - [[エディタ|editor]]
 - [[mini-リファレンス|mini-reference]]
   - [[図|reference-figure]]
-  - 表
-  - リスト
-  - 数学表現
-- Tips
+  - [[表|reference-table]]
+  - [[リスト|reference-list]]
+  - [[数学表現|reference-expression]]
+- [[Tips|Tips]]
