@@ -10,4 +10,4 @@
   - [[リスト|reference-list]]
   - [[数学表現|reference-expression]]
   - [[アルゴリズム|reference-algorithm]]
-- [[Tips|Tips]]
+- [Tips](https://github.com/PMOB/study-tex/tree/master/Tips)
