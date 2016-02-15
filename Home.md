@@ -20,6 +20,6 @@ TeXの基本や書き方についてまとめます。嘘です。だいたいLa
   - [[リスト|reference-list]]
   - [[数学表現|reference-expression]]
   - [[アルゴリズム|reference-algorithm]]
-- [[Tips|Tips]]
+- [Tips](https://github.com/PMOB/study-tex/tree/master/Tips)
 
 「これ違うけど」「なんだこのクソ分かりづらい」ということがあったら[@PMOB_](https://twitter.com/PMOB_)へ一報願いたく
