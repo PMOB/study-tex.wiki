@@ -6,14 +6,14 @@
   \label{alg:something}
 \begin{algorithmic}
 \Function{funcname}{arguments}
-  \State{$x \gets value$}
+  \State $x \gets value$
   \While{$x < 10$}
-    \Call{print}{x}
+    \State \Call{print}{x}
     \If{$x > 7$}
-      State{break}
+      \State break
     \EndIf
   \EndWhile
-  \Return $x$
+  \State \Return $x$
 \EndFunction
 \end{algorithmic}
 \end{algorithm}
