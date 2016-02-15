@@ -24,7 +24,8 @@
 
 環境には色々ありますが、書きやすさの点から
 疑似コードの記述に`algorithmic`環境、ラップに`algorithm`環境の使用をおすすめします。
-`algorithmic`の使用には`algorithmicx`、`algorithm`環境の使用には`algorithms`のインストールが必要になります。
+`algorithmic`環境の使用には`algorithmicx`のインストールと`algpseudocode`パッケージの利用、
+`algorithm`環境の使用には`algorithms`のインストール`algorithm`パッケージの利用が必要になります。
 
 ```sh
 sudo tlmgr install algorithmicx
