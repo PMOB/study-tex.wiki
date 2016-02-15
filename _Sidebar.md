@@ -9,4 +9,5 @@
   - [[表|reference-table]]
   - [[リスト|reference-list]]
   - [[数学表現|reference-expression]]
+  - [[アルゴリズム|reference-algorithm]]
 - [[Tips|Tips]]
