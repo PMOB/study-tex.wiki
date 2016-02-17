@@ -24,6 +24,11 @@ sudo apt-get install texlive texlive-lang-cjk
 ```
 ですかね。もしかしたらpopplerが必要かもしれません。
 
+- Linux (マニュアルインストール編)
+  - https://wiki.archlinux.org/index.php/User:Ms/TeX_Live_Manual_Installation
+  - `/usr/local/texlive`に入るはず．
+  - ディストリに左右されないのでぶっちゃけ最安定かもしれません．
+
 - インストールする際の注意点
   - 分からなかったらgoogle先生に聞く
   - きつかったら聞ける人に助けを乞う
