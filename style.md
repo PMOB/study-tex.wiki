@@ -121,7 +121,7 @@ listingsのキャプションのタイトルは`\lstlistingname`で定義され�
 
 `mylist.sty`
 ```tex
-\usepackage{listings}
+\RequirePackage{listings}
 
 \newcommand{\lstref}[1]{リスト\ref{lst:#1}}
 \renewcommand{\lstlistingname}{リスト}
@@ -162,11 +162,14 @@ Blah Blah Blah
 ```
 
 上のように`mylist.sty`を作成し、`usepackage{mylist}`とすれば、texファイルに`mylist.sty`が読み込まれます。
-これで最初のコードと同様の動きをします。
-お気づきかと思いますが、実は**パッケージ**は`TEXINPUTS`で指定された範囲内にあるstyファイルのことだったわけです。
+これで最初のコードと同様の動きをします[*1](#usepackage)。
+お気づきかと思いますが、**パッケージ**は`TEXINPUTS`で指定された範囲内にあるstyファイルのことだったわけです。
 
 これでLaTeXを書くのに必要な事項はだいたい抑えたと思います。
 あとは具体的な仕様やなんやらを調べながら書いていただければ
 
 
 [[next >>|convert]]
+
+<a name="usepackage">
+*1: lstでは（というか文書以外では）正しいエラー表示のために`usepackage`コマンドを`RequirePackage`とします。
