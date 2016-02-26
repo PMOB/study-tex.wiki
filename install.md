@@ -18,6 +18,7 @@ Windows, OSX, Linux, BSDなどほとんどのOS上で動きます。
   - こちらで入るのがw32tex [TeXインストーラ](http://www.math.sci.hokudai.ac.jp/~abenori/soft/abtexinst.html)
     - [参考のBlog記事](http://did2memo.net/2012/04/23/easy-latex-install-windows-201204/)
     - w32texはTeXをwindows向けに作ったものだったらけど，今ではTeXLiveのものを取り込むようになったらしい．
+    - [wikipedia](https://ja.wikipedia.org/wiki/W32TeX)
 - Linux 
 ```
 sudo apt-get update
