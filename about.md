@@ -12,7 +12,7 @@ LaTeXとは
 TeXをいい感じに扱えるようにちょろちょろしたのがLaTeXです。
 我々が主に扱うのはLaTeX。
 TeXはプログラミング言語でLaTeXはマークアップ言語だとかなんとか。
-LateX2eというのはLaTeXの最新版(2016年1月現在)のことだそうです。
+LaTeX2eというのはLaTeXの最新版(2016年1月現在)のことだそうです。
 次バージョンは3が予定されているとか。
 
 詳しくは[ここ](https://oku.edu.mie-u.ac.jp/~okumura/texwiki/?LaTeX "LaTeX - TeX Wik")をチェキだ！
