@@ -13,11 +13,11 @@ Windows, OSX, Linux, BSDなどほとんどのOS上で動きます。
     basicTeXにtlmgrで必要になったパッケージを追加していくスタイル。
 
 - Windows
+  - TeXLiveがこっち [TeX Wiki](https://texwiki.texjp.org/?TeX%20Live%2FWindows)
+    - こっちが良さそう...(求む情報)
   - こちらで入るのがw32tex [TeXインストーラ](http://www.math.sci.hokudai.ac.jp/~abenori/soft/abtexinst.html)
     - [参考のBlog記事](http://did2memo.net/2012/04/23/easy-latex-install-windows-201204/)
-  - TeXLiveがこっち [TeX Wiki](https://texwiki.texjp.org/?TeX%20Live%2FWindows)
-    - こっちが良さそう...?(求む情報)
-
+    - w32texはTeXをwindows向けに作ったものだったらけど，今ではTeXLiveのものを取り込むようになったらしい．
 - Linux 
 ```
 sudo apt-get update
