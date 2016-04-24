@@ -22,4 +22,4 @@ TeXの基本や書き方についてまとめます。嘘です。だいたいLa
   - [[アルゴリズム|reference-algorithm]]
 - [Tips](https://github.com/PMOB/study-tex/tree/master/Tips)
 
-「これ違うけど」「なんだこのクソ分かりづらい」ということがあったら[@PMOB_](https://twitter.com/PMOB_)へ一報願いたく
+「これ違うけど」「なんだこのクソ分かりづらい」ということがあったらPRないし[@PMOB_](https://twitter.com/PMOB_)へ一報願いたく
